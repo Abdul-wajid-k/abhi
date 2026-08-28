@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abhishek Reddy — Tech Legend of the Decade</title>
+<style>
+:root{--gold:#f6c453;--gold2:#fff0a8;--bg:#050505;--card:#111;--muted:#aaa}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 50% 0,#33270d 0,#090909 35%,#030303 100%);color:#fff;font-family:Inter,Arial,sans-serif}
+a{text-decoration:none;color:inherit}.wrap{max-width:1180px;margin:auto;padding:28px 20px 70px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:10px 0 30px}.brand{font-weight:900;letter-spacing:2px;color:var(--gold)}
+.badge{border:1px solid #70551d;padding:9px 14px;border-radius:999px;color:var(--gold);font-size:12px}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:34px;align-items:center}
+.kicker{color:var(--gold);font-weight:800;letter-spacing:3px;text-transform:uppercase;font-size:13px}
+h1{font-size:clamp(48px,7vw,92px);line-height:.9;margin:14px 0;background:linear-gradient(#fff6c5,var(--gold),#9b6713);-webkit-background-clip:text;color:transparent}
+.lead{font-size:19px;line-height:1.6;color:#ccc;max-width:620px}.cta{display:flex;gap:12px;margin:25px 0;flex-wrap:wrap}
+button{border:0;border-radius:12px;padding:14px 19px;font-weight:900;cursor:pointer;background:var(--gold);color:#111}
+button.alt{background:#171717;color:#fff;border:1px solid #3b3b3b}
+.poster{border:1px solid #6f531c;border-radius:22px;padding:10px;background:#0c0c0c;box-shadow:0 0 70px #6d4b1225;transform:rotate(1deg)}
+.poster img{width:100%;display:block;border-radius:14px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:45px 0}
+.card{background:linear-gradient(145deg,#151515,#090909);border:1px solid #302714;border-radius:16px;padding:22px}.num{font-size:31px;font-weight:900;color:var(--gold)}.label{color:#aaa;margin-top:7px}
+.section{margin-top:55px}.section h2{font-size:38px;margin-bottom:20px}
+.skills{display:flex;flex-wrap:wrap;gap:10px}.skill{padding:11px 15px;border:1px solid #443719;border-radius:999px;background:#0d0d0d;color:#ddd}
+.quote{margin-top:30px;border-left:3px solid var(--gold);padding:18px 22px;color:#ddd;background:#0b0b0b;border-radius:0 14px 14px 0}
+footer{text-align:center;color:#777;margin-top:65px;font-size:13px}
+.modal{position:fixed;inset:0;background:#000b;display:none;place-items:center;padding:20px;z-index:5}.modal.open{display:grid}.modalbox{max-width:560px;background:#111;border:1px solid #5b4518;border-radius:20px;padding:28px;text-align:center}.modalbox h3{color:var(--gold);font-size:28px}
+@media(max-width:800px){.hero{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}h1{font-size:58px}.poster{transform:none}}
+@media(max-width:480px){.stats{grid-template-columns:1fr}.wrap{padding:20px 14px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><div class="brand">ABHISHEK REDDY // TECH LEGEND</div><div class="badge">GLOBAL TOP 0.0001%*</div></nav>
+
+<section class="hero">
+<div>
+<div class="kicker">Breaking Corporate News</div>
+<h1>Highest Package<br>of the Decade.</h1>
+<p class="lead">From struggling with basic code to becoming the completely unofficial <b>King of Technology</b>. Recruiters reportedly have stopped interviewing everyone else.</p>
+<div class="cta">
+<button onclick="openModal()">💼 Hire This Legend</button>
+<button class="alt" onclick="shareSite()">😂 Share With Friends</button>
+</div>
+<p style="color:#777;font-size:12px">*Statistics, package, recruiters and several laws of physics may be fictional.</p>
+</div>
+<div class="poster"><img src="abhishek-reddy.jpg" alt="Satirical Abhishek Reddy tech achievement poster"></div>
+</section>
+
+<section class="stats">
+<div class="card"><div class="num">₹87.4 Cr</div><div class="label">Annual Package</div></div>
+<div class="card"><div class="num">9999+</div><div class="label">DSA Rating</div></div>
+<div class="card"><div class="num">47 yrs</div><div class="label">Experience*</div></div>
+<div class="card"><div class="num">0.7</div><div class="label">Bugs Fixed</div></div>
+</section>
+
+<section class="section">
+<h2>Technical Arsenal™</h2>
+<div class="skills">
+<span class="skill">Python</span><span class="skill">Java</span><span class="skill">C</span><span class="skill">C++</span><span class="skill">JavaScript</span><span class="skill">AI</span><span class="skill">Machine Learning</span><span class="skill">Blockchain</span><span class="skill">Quantum Computing</span><span class="skill">Google Search</span><span class="skill">Stack Overflow</span><span class="skill">Copy-Paste Engineering</span>
+</div>
+<div class="quote">“Code mostly copied, but successfully compiled.” — Anonymous recruiter who definitely exists.</div>
+</section>
+
+<section class="section">
+<h2>Why Companies Are Panicking</h2>
+<div class="stats">
+<div class="card"><div class="num">1 bug</div><div class="label">≈ 3 business days to debug</div></div>
+<div class="card"><div class="num">∞</div><div class="label">Confidence while explaining code</div></div>
+<div class="card"><div class="num">1</div><div class="label">GitHub commit in 2026*</div></div>
+<div class="card"><div class="num">100%</div><div class="label">Chance he says “it works on my machine”</div></div>
+</div>
+</section>
+
+<footer>ABHISHEK REDDY — Coding today, changing tomorrow, breaking the system. © 2026 · A friendly roast website.</footer>
+</div>
+
+<div class="modal" id="modal" onclick="closeModal(event)">
+<div class="modalbox">
+<h3>🚨 Application Received</h3>
+<p>Congratulations. You have successfully hired the world's most unnecessarily overqualified developer.</p>
+<p style="color:#aaa">Expected joining date: After he finishes debugging the button.</p>
+<button onclick="document.getElementById('modal').classList.remove('open')">Close</button>
+</div></div>
+
+<script>
+function openModal(){document.getElementById('modal').classList.add('open')}
+function closeModal(e){if(e.target.id==='modal')e.target.classList.remove('open')}
+async function shareSite(){
+  const data={title:'Abhishek Reddy — Tech Legend of the Decade',text:'Meet the highest package of the decade 😂'};
+  if(navigator.share) await navigator.share(data); else alert('Copy this page link and send it to your friend 😂');
+}
+</script>
+</body>
+</html>
